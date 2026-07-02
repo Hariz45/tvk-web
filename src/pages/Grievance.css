@@ -1,0 +1,12 @@
+.success-modal { position: relative; }
+.success-modal__tick { font-size: 56px; color: var(--tvk-green); margin-bottom: 14px; }
+.success-modal h3 { font-size: 17px; text-transform: none; letter-spacing: 0; line-height: 1.4; margin-bottom: 8px; }
+.success-modal__tamil { font-size: 13.5px; margin-bottom: 20px; }
+.success-modal__meta {
+  display: flex; justify-content: space-between; gap: 10px;
+  background: var(--surface-2); border-radius: 10px; padding: 16px; margin-bottom: 20px;
+}
+.success-modal__meta div { display: flex; flex-direction: column; gap: 4px; }
+.success-modal__meta span { font-size: 11px; text-transform: uppercase; color: var(--text-muted); }
+.success-modal__meta strong { font-size: 13.5px; color: var(--tvk-red); }
+.success-modal__actions { display: flex; gap: 10px; justify-content: center; }

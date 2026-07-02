@@ -1,0 +1,2 @@
+.confetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.confetti__piece { position: absolute; top: 0; width: 8px; height: 14px; border-radius: 2px; }

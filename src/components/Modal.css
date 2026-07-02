@@ -1,0 +1,22 @@
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(23,19,15,0.6);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
+.modal-box {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 36px 32px;
+  max-width: 460px; width: 100%;
+  position: relative;
+  box-shadow: var(--shadow-strong);
+  text-align: center;
+}
+.modal-box__close {
+  position: absolute; top: 14px; right: 14px;
+  background: var(--surface-2); border: none;
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text);
+}

@@ -1,0 +1,9 @@
+.scroll-top {
+  position: fixed; bottom: 26px; right: 26px; z-index: 90;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--tvk-red); color: #fff; border: none;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--shadow-strong);
+  font-size: 16px;
+}
+.scroll-top:hover { background: var(--tvk-red-deep); }

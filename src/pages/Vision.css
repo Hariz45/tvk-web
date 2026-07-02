@@ -1,0 +1,19 @@
+.vision__layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 48px;
+  margin-top: 32px;
+  align-items: start;
+}
+.vision__note {
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+  border-top: 3px solid var(--tvk-gold);
+}
+.vision__note h4 { font-size: 15px; margin-bottom: 10px; }
+.vision__note p { font-size: 14px; margin: 0; }
+@media (max-width: 860px) {
+  .vision__layout { grid-template-columns: 1fr; }
+  .vision__note { position: static; }
+}

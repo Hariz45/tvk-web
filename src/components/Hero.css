@@ -1,0 +1,54 @@
+
+.hero {
+  position: relative;
+  background: var(--tvk-ink);
+  color: #d64343;
+  padding: 140px 0 220px;
+  overflow: hidden;
+}
+.hero__flagwave {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 220px;
+  opacity: 0.9;
+}
+.hero__flagwave svg { width: 100%; height: 100%; }
+
+.hero__inner { position: relative; z-index: 2; max-width: 760px; }
+.hero__eyebrow { color: var(--tvk-gold-soft); }
+.hero__eyebrow::before { background: var(--tvk-gold); }
+
+.hero__title {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.05;
+  margin: 18px 0 14px;
+  color: #ff1616;
+}
+.hero__title span{
+  color:yellow;
+}
+.hero__title-sub {
+  display: block;
+  font-size: 0.32em;
+  letter-spacing: 0.12em;
+  color: var(--tvk-gold-soft);
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+.hero__pillars {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #e8e2d8;
+  margin-bottom: 36px;
+}
+.hero__dot { width: 5px; height: 5px; border-radius: 50%; background: var(--tvk-red); display: inline-block; margin: 0 12px 2px; }
+
+.hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero .btn-outline { border-color: rgba(255,255,255,0.4); color: #fff; }
+.hero .btn-outline:hover { background: #fff; color: var(--tvk-ink); }
+
+@media (max-width: 640px) {
+  .hero { padding: 110px 0 160px; }
+}

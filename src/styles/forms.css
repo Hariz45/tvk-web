@@ -1,0 +1,105 @@
+/* Shared form styling used by Grievance, Appointment, Volunteer, Contact pages */
+.form-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 40px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.form-field { display: flex; flex-direction: column; gap: 8px; }
+.form-field--full { grid-column: 1 / -1; }
+.form-field label {
+  font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--text);
+}
+.form-field input,
+.form-field select,
+.form-field textarea {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text);
+  font-family: var(--font-body);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--tvk-red);
+  box-shadow: 0 0 0 3px var(--tvk-red-tint);
+}
+[data-theme='dark'] .form-field input:focus,
+[data-theme='dark'] .form-field select:focus,
+[data-theme='dark'] .form-field textarea:focus {
+  box-shadow: 0 0 0 3px rgba(215,25,32,0.25);
+}
+.form-field textarea { resize: vertical; min-height: 110px; }
+.form-error { color: var(--tvk-red); font-size: 12px; }
+
+.option-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.option-pill {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  display: flex; align-items: center; gap: 6px;
+  color: var(--text);
+}
+.option-pill--active {
+  background: var(--tvk-red);
+  border-color: var(--tvk-red);
+  color: #fff;
+}
+
+.priority-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.priority-chip {
+  flex: 1;
+  min-width: 90px;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+.priority-chip--active.priority-Low { background: #dff3e6; border-color: var(--tvk-green); color: var(--tvk-green); }
+.priority-chip--active.priority-Medium { background: #fef3d6; border-color: var(--tvk-gold); color: #8a6a1c; }
+.priority-chip--active.priority-High { background: #ffe3d1; border-color: #d9762b; color: #9c4c14; }
+.priority-chip--active.priority-Emergency { background: var(--tvk-red-tint); border-color: var(--tvk-red); color: var(--tvk-red); }
+
+.checkbox-row { display: flex; align-items: flex-start; gap: 10px; }
+.checkbox-row input { margin-top: 3px; }
+.checkbox-row label { font-size: 13px; font-weight: 400; text-transform: none; color: var(--text-muted); }
+
+.upload-box {
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  cursor: pointer;
+  position: relative;
+}
+.upload-box:hover { border-color: var(--tvk-red); }
+.upload-box input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.upload-preview { margin-top: 14px; max-height: 160px; border-radius: 8px; overflow: hidden; }
+
+.form-submit { display: flex; justify-content: flex-end; margin-top: 8px; }
+
+@media (max-width: 640px) {
+  .form-card { padding: 26px 20px; }
+  .form-grid { grid-template-columns: 1fr; }
+}

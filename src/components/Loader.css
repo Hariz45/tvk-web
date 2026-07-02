@@ -1,0 +1,8 @@
+.loader {
+  position: fixed; inset: 0; z-index: 999;
+  background: var(--tvk-ink);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 18px;
+}
+.loader__emblem { width: 64px; height: 64px; }
+.loader p { color: var(--tvk-gold-soft); font-family: var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; font-size: 14px; }
